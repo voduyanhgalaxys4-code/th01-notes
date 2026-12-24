@@ -12,7 +12,6 @@ React Native, Expo SDK 58, JavaScript
 
 ## Cách chạy
 npm install
-
 npx expo start
 
 ## Tự kiểm thử (Expo Go trên Android)
