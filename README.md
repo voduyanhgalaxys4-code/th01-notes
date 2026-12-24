@@ -22,5 +22,5 @@ npx expo start
 - Quay lại danh sách: ĐÃ THỬ
 
 ## Ghi chú thực hành với PLAI
-- Em đã hỏi: ...
-- Em đã xử lý: ...
+- Em đã hỏi: Em bấm vào một ghi chú thì làm sao app biết mở đúng cái đó?
+- Em đã xử lý: Em hiểu mỗi ghi chú có id riêng. Khi bấm, app lưu id vào selectedId rồi dùng find để tìm đúng ghi chú đó
