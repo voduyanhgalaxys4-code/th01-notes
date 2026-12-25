@@ -16,11 +16,11 @@ npm install
 npx expo start
 
 ## Tự kiểm thử (Expo Go trên Android)
-- Thêm ghi chú: ĐÃ THỬ
-- Mở đúng chi tiết từng ghi chú: ĐÃ THỬ
-- Sửa ghi chú: ĐÃ THỬ
-- Lưu khi để trống hiện cảnh báo: ĐÃ THỬ
-- Quay lại danh sách: ĐÃ THỬ
+- Thêm ghi chú: PASS
+- Mở đúng chi tiết từng ghi chú: PASS
+- Sửa ghi chú: PASS
+- Lưu khi để trống hiện cảnh báo: PASS
+- Quay lại danh sách: PASS
 
 ## Ghi chú thực hành với PLAI
 - Em đã hỏi: Em bấm vào một ghi chú thì làm sao app biết mở đúng cái đó?
