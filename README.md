@@ -22,6 +22,7 @@ npx expo start
 - Lưu khi để trống hiện cảnh báo: PASS
 - Quay lại danh sách: PASS
 
-## Ghi chú thực hành với PLAI
-- Em đã hỏi: Em bấm vào một ghi chú thì làm sao app biết mở đúng cái đó?
-- Em đã xử lý: Em hiểu mỗi ghi chú có id riêng. Khi bấm, app lưu id vào selectedId rồi dùng find để tìm đúng ghi chú đó
+## Ghi chú quá trình học với PLAI
+- Vấn đề em đã hỏi: cách kiểm tra luồng dữ liệu khi nhấn ghi chú để mở đúng màn hình chi tiết
+- Gợi ý em nhận được: kiểm tra id của từng ghi chú, dữ liệu truyền sang màn hình chi tiết và nội dung sau khi sửa
+- Cách em tự xử lý: em tạo hai ghi chú, mở từng cái và sửa thử một cái; app hiện đúng nội dung nên không sửa code
